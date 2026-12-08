@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       ipa_url:
-        description: "Direct link to a decrypted Spotify IPA"
+          description: "1GTOU0NL-wLe126q1mlij6KVhceP2WKb3"
         required: true
         type: string
       upload_method:
